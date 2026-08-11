@@ -1,0 +1,575 @@
+@import url("https://fonts.googleapis.com/css2?family=Karla:wght@400;500;700;800&family=Markazi+Text:wght@400;500;600;700&display=swap");
+
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  --green: #495e57;
+  --yellow: #f4ce14;
+  --coral: #ee9972;
+  --peach: #fbdabb;
+  --light-gray: #edefee;
+  --dark-gray: #333333;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  color: var(--dark-gray);
+  background: white;
+  font-family: "Karla", Arial, sans-serif;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.container {
+  width: min(100% - 2rem, 900px);
+  margin-inline: auto;
+}
+
+/* Header */
+
+.site-header {
+  padding: 1rem 0;
+  background: white;
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+}
+
+.site-logo {
+  display: block;
+  width: 160px;
+  height: auto;
+}
+
+/* Navigation */
+
+.site-nav ul {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.site-nav a {
+  color: var(--dark-gray);
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.site-nav a:hover {
+  color: var(--green);
+}
+
+.site-nav a:focus-visible {
+  outline: 3px solid var(--yellow);
+  outline-offset: 4px;
+}
+
+/* Main and footer will be completed next */
+
+main {
+  flex: 1;
+  padding: 0;
+  background: white;
+}
+
+footer {
+ /* Footer */
+
+.site-footer {
+  padding: 4rem 0 2rem;
+  color: var(--dark-gray);
+  background: var(--light-gray);
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.2fr repeat(3, 1fr);
+  gap: 2.5rem;
+}
+
+.footer-logo {
+  display: block;
+  width: 160px;
+  height: 50px;
+  object-fit: contain;
+}
+
+.footer-column h2 {
+  margin: 0 0 1rem;
+
+  color: var(--green);
+  font-family: "Karla", Arial, sans-serif;
+  font-size: 1rem;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.footer-column ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.footer-column li {
+  margin-bottom: 0.5rem;
+}
+
+.footer-column a {
+  color: var(--dark-gray);
+  text-decoration: none;
+}
+
+.footer-column a:hover {
+  color: var(--green);
+  text-decoration: underline;
+}
+
+.footer-column address {
+  font-style: normal;
+}
+
+.footer-column address p {
+  margin: 0 0 0.5rem;
+}
+
+.footer-copyright {
+  grid-column: 1 / -1;
+
+  margin: 1rem 0 0;
+  padding-top: 1.5rem;
+
+  border-top: 1px solid #c8cecc;
+  font-size: 0.875rem;
+}
+}
+
+/* Shared button */
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  min-height: 48px;
+  padding: 0.75rem 1.5rem;
+
+  color: var(--dark-gray);
+  background: var(--yellow);
+
+  font-weight: 700;
+  text-decoration: none;
+
+  border: 0;
+  border-radius: 16px;
+  cursor: pointer;
+}
+
+.button:hover {
+  background: var(--peach);
+}
+
+.button:focus-visible {
+  outline: 3px solid white;
+  outline-offset: 4px;
+}
+
+/* Hero */
+
+.hero {
+  margin-bottom: 4.5rem;
+  color: white;
+  background: var(--green);
+}
+
+.hero-content {
+  position: relative;
+
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+
+  min-height: 330px;
+}
+
+.hero-copy {
+  padding: 2.5rem 0 3rem;
+}
+
+.hero-copy h1 {
+  margin: 0;
+
+  color: var(--yellow);
+  font-family: "Markazi Text", Georgia, serif;
+  font-size: 4rem;
+  font-weight: 500;
+  line-height: 0.85;
+}
+
+.hero-copy h2 {
+  margin: 0 0 1rem;
+
+  color: white;
+  font-family: "Markazi Text", Georgia, serif;
+  font-size: 2.5rem;
+  font-weight: 400;
+  line-height: 1;
+}
+
+.hero-copy p {
+  max-width: 28rem;
+  margin: 0 0 1.5rem;
+
+  font-size: 1.125rem;
+  line-height: 1.5;
+}
+
+.hero-image-wrapper {
+  position: relative;
+  min-height: 330px;
+}
+
+.hero-image {
+  position: absolute;
+  top: 2rem;
+  right: 0;
+
+  width: 100%;
+  max-width: 360px;
+  height: 380px;
+
+  object-fit: cover;
+  border-radius: 16px;
+}
+
+/* Specials */
+
+.specials {
+  padding-top: 2rem;
+  padding-bottom: 5rem;
+}
+
+.specials-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+
+  margin-bottom: 2rem;
+}
+
+.specials-heading h2 {
+  margin: 0;
+
+  color: var(--dark-gray);
+  font-family: "Markazi Text", Georgia, serif;
+  font-size: 3rem;
+  font-weight: 500;
+  line-height: 1;
+}
+
+.special-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.special-card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+
+  background: var(--light-gray);
+  border-radius: 16px 16px 0 0;
+}
+
+.special-card-image {
+  display: block;
+  width: 100%;
+  height: 190px;
+
+  object-fit: cover;
+}
+
+.special-card-content {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding: 1.25rem;
+}
+
+.special-card-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.special-card-heading h3 {
+  margin: 0;
+
+  color: var(--dark-gray);
+  font-size: 1.125rem;
+}
+
+.special-card-heading span {
+  color: var(--coral);
+  font-weight: 700;
+}
+
+.special-card-content p {
+  flex: 1;
+
+  color: var(--green);
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.delivery-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+
+  color: var(--dark-gray);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.delivery-link:hover {
+  color: var(--green);
+}
+
+.delivery-icon {
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+}
+
+/* Testimonials */
+
+.testimonials {
+  padding: 4rem 0;
+  background: var(--light-gray);
+}
+
+.testimonials h2 {
+  margin: 0 0 2.5rem;
+
+  color: var(--dark-gray);
+  font-family: "Markazi Text", Georgia, serif;
+  font-size: 3rem;
+  font-weight: 500;
+  text-align: center;
+}
+
+.testimonial-cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+}
+
+.testimonial-card {
+  padding: 1.25rem;
+  background: white;
+  border-radius: 16px;
+}
+
+.rating {
+  margin: 0 0 1rem;
+  color: var(--yellow);
+  font-size: 1.1rem;
+}
+
+.customer-profile {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.customer-avatar {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 44px;
+  height: 44px;
+
+  color: white;
+  background: var(--green);
+  font-weight: 700;
+  border-radius: 50%;
+}
+
+.testimonial-card blockquote {
+  margin: 1rem 0 0;
+}
+
+.testimonial-card blockquote p {
+  margin: 0;
+  color: var(--green);
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+/* About */
+
+.about {
+  padding: 5rem 0;
+  background: white;
+}
+
+.about-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 4rem;
+}
+
+.about-copy h2 {
+  margin: 0;
+
+  color: var(--green);
+  font-family: "Markazi Text", Georgia, serif;
+  font-size: 4rem;
+  font-weight: 500;
+  line-height: 0.85;
+}
+
+.about-copy h3 {
+  margin: 0 0 1.5rem;
+
+  color: var(--dark-gray);
+  font-family: "Markazi Text", Georgia, serif;
+  font-size: 2.5rem;
+  font-weight: 400;
+}
+
+.about-copy p {
+  max-width: 32rem;
+
+  color: var(--dark-gray);
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.about-images {
+  position: relative;
+  min-height: 430px;
+}
+
+.about-image {
+  position: absolute;
+
+  width: 260px;
+  height: 330px;
+
+  object-fit: cover;
+  border-radius: 16px;
+}
+
+.about-image-one {
+  bottom: 0;
+  left: 0;
+}
+
+.about-image-two {
+  top: 0;
+  right: 0;
+}
+
+@media (max-width: 768px) {
+  .header-inner {
+    flex-direction: column;
+
+    .hero {
+  margin-bottom: 0;
+}
+
+.hero-content {
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  padding-bottom: 2rem;
+}
+
+.hero-copy {
+  padding-bottom: 0;
+}
+
+.hero-image-wrapper {
+  min-height: auto;
+}
+
+.hero-image {
+  position: static;
+
+  max-width: none;
+  height: 280px;
+}
+  }
+
+  .site-nav ul {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .specials-heading {
+  align-items: flex-start;
+  flex-direction: column;
+}
+
+.special-cards {
+  grid-template-columns: 1fr;
+}
+
+.special-card-image {
+  height: 220px;
+}
+.testimonial-cards {
+  grid-template-columns: 1fr;
+}
+.about-content {
+  grid-template-columns: 1fr;
+  gap: 2rem;
+}
+
+.about-images {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+
+  min-height: auto;
+}
+
+.about-image {
+  position: static;
+
+  width: 100%;
+  height: 260px;
+}
+
+.footer-grid {
+  grid-template-columns: 1fr;
+  text-align: left;
+}
+
+.footer-logo {
+  width: 140px;
+}
+}
